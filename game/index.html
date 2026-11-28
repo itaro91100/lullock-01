@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: MIT -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lullock — one slow rotating puzzle that dims and quiets as you play, and closes on a short breathing cue. No score, no timer, no fail state.">
+<title>Lullock — the bedtime puzzle that dims you to sleep</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="stage">
+  <header class="masthead">
+    <h1>Lullock</h1>
+    <p class="tagline">one slow turning, one quiet night</p>
+  </header>
+
+  <div class="canvas-wrap">
+    <canvas id="sky" width="960" height="640" aria-label="The dream wheel: drag slowly to turn it and settle each star into place"></canvas>
+    <div class="breath-word" id="breathWord" aria-live="polite"></div>
+    <button class="sound-btn" id="soundBtn" type="button" aria-pressed="true" title="Sound on or off">sound&nbsp;on</button>
+  </div>
+
+  <p class="hint" id="hint">Drag the wheel, slowly. When a star drifts home it settles and the night grows darker and quieter.</p>
+  <p class="count" id="count" aria-live="polite"></p>
+
+  <div class="ending" id="ending" hidden>
+    <p class="sleep-well">Sleep well.</p>
+    <p class="ending-sub">The wheel is whole and the night is dark. Close your eyes.</p>
+    <button class="again-btn" id="againBtn" type="button">Begin again</button>
+  </div>
+
+  <footer class="foot">
+    <p>Lullock is a wind-down, not a race. There is no score, no timer and no way to fail.</p>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
